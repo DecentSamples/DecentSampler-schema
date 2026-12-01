@@ -1817,6 +1817,11 @@ How far, in pixels, the outline extends outside the letters. On its own the outl
 black. Requires 1.33.0 (0000490).
             </xs:documentation></xs:annotation>
         </xs:attribute>
+        <xs:attribute name="bold" type="xs:boolean" default="false">
+            <xs:annotation><xs:documentation>
+Whether the label's text is bold, e.g. to set a section heading apart. Requires 1.45.0 (0000648).
+            </xs:documentation></xs:annotation>
+        </xs:attribute>
 
         <xs:attributeGroup ref="textProperties" />
         <xs:attributeGroup ref="widgetGeometry" />
