@@ -5838,7 +5838,7 @@ This is useful when setting up drums as it will allow you mute one hi-hat when a
         <xs:attribute name="silencingMode" default="fast">
             <xs:annotation><xs:documentation>
 Controls how quickly voices get silenced.
-`fast` = immediately; `normal` = triggers the sample's release phase.
+`fast` = within a few milliseconds (a 5 ms fade, so the cut doesn't click; a voice with `ampEnvEnabled="false"` stops at once); `normal` = triggers the sample's release phase.
 This second option, when used in conjunction with the release attribute, allows you to specify a longer release time.
 
 Values: `fast`, `normal`. Default: `fast`
